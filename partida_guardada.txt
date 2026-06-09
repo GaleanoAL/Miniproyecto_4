@@ -1,0 +1,18 @@
+[PARTIDA]
+fecha=2026-06-08 18:26:46
+turno_actual=1
+es_turno_j1=false
+
+[JUGADOR1]
+nombre=Jugador 1
+lp=7580
+mano=Sangan 14|Monstruo|1540|1280|2;TyphoonOfMagicalSpace|Carta;Blue-Eyes 4|Monstruo|740|680|4;Neo-Spacian 20|Monstruo|2020|1640|8;Exodia 3|Monstruo|660|620|3;
+campo=
+mazo_size=19
+
+[JUGADOR2]
+nombre=Jugador 2
+lp=8000
+mano=SakuretsuArmor|Carta;SakuretsuArmor|Carta;Hinotama|Carta;Mago Oscuro 1|Monstruo|500|500|1;Curse of Dragon 6|Monstruo|900|800|6;
+campo=Lyla 25|2420|1940|1|ATK;
+mazo_size=19
